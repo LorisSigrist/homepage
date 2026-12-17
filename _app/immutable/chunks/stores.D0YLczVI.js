@@ -1,4 +1,4 @@
-import { s as stores } from "./entry.B-Oux70n.js";
+import { s as stores } from "./entry.D-SmNpL7.js";
 const getStores = () => {
   const stores$1 = stores;
   return {
