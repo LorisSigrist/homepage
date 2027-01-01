@@ -1,4 +1,4 @@
-import { s as stores } from "./entry.DfpcU3lE.js";
+import { s as stores } from "./entry.BPPE_o2p.js";
 const getStores = () => {
   const stores$1 = stores;
   return {
